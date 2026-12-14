@@ -6,33 +6,19 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: journal14.pocketfern.top
+  server: 37.139.40.128
   port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: journal14.pocketfern.top
+  servername: notes128.gazette.help
   network: ws
   ws-opts:
-    path: /api/editions/j14-de
+    path: /api/notes/v128-fi
     headers:
-      Host: journal14.pocketfern.top
+      Host: notes128.gazette.help
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  type: vless
-  server: journal14.pocketfern.top
-  port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: journal14.pocketfern.top
-  network: ws
-  ws-opts:
-    path: /api/editions/j14-de
-    headers:
-      Host: journal14.pocketfern.top
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: ss
   server: 130.49.189.158
   port: 43558
@@ -46,7 +32,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,6 +39,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
