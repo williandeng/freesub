@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaohe
-  type: vless
-  server: 46.202.30.193
-  port: 443
-  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
+  type: ss
+  server: 194.38.23.137
+  port: 51348
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.tacemor185.workers.dev
-  network: ws
-  ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.tacemor185.workers.dev
 - name: 🇺🇦 UA 02 - xiaohe
   type: ss
   server: 178.94.237.9
